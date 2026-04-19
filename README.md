@@ -9,7 +9,9 @@ This package shows only the public proof surface, not the internal protocol, cor
 
 Live lineage page: https://auxtho.com/lineage/isp/
 
----## What ISP is
+---
+
+## What ISP is
 
 ISP is:
 - an AI workflow verification layer
@@ -94,6 +96,7 @@ A separate internal agent-assisted development example exists, but it is not inc
 
 The generated `index.html` included in the proof workspace is preserved as the actual output of the run.
 Its copy should not be read as the current public positioning for ISP.
+
 
 
 
