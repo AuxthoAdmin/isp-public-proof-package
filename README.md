@@ -1,19 +1,15 @@
 # ISP
 ## AI workflow verification layer
 
-ISP is a separate prototype from the broader design lineage behind Auxtho.
+ISP is a separate public proof-of-run package from the design lineage behind Auxtho.
 
-It explores a simple idea:
-AI work should not disappear between request and result.
+It explores a direction we care about: how delegated AI work can stay visible, reviewable, and easier to continue over time.
 
-This repository publishes a public proof package showing how one request can move into visible progress and return as a reviewable result.
-
-It should not be read as the current Auxtho production core.
+This package shows only the public proof surface, not the internal protocol, correction logic, or production core.
 
 Live lineage page: https://auxtho.com/lineage/isp/
 
----
-## What ISP is
+---## What ISP is
 
 ISP is:
 - an AI workflow verification layer
@@ -98,6 +94,7 @@ A separate internal agent-assisted development example exists, but it is not inc
 
 The generated `index.html` included in the proof workspace is preserved as the actual output of the run.
 Its copy should not be read as the current public positioning for ISP.
+
 
 
 
