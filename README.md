@@ -8,10 +8,11 @@ AI work should not disappear between request and result.
 
 This repository publishes a public proof package showing how one request can move into visible progress and return as a reviewable result.
 
-It should not be read as the current production core of Auxtho.
+It should not be read as the current Auxtho production core.
+
+Live lineage page: https://auxtho.com/lineage/isp/
 
 ---
-
 ## What ISP is
 
 ISP is:
@@ -97,6 +98,8 @@ A separate internal agent-assisted development example exists, but it is not inc
 
 The generated `index.html` included in the proof workspace is preserved as the actual output of the run.
 Its copy should not be read as the current public positioning for ISP.
+
+
 
 
 
