@@ -68,6 +68,8 @@ Auxtho remains focused on governed release for AI-assisted internal artifacts.
 
 ISP Layer should be understood as a separate prototype from the design lineage behind Auxtho, not as the current Auxtho production core.
 
+We publish it because the same design concern appears across Auxtho work: AI output should remain bounded, visible, and reviewable before it is treated as complete.
+
 ## Observed Reuse Traces
 
 This package may include redacted traces where an assistant used ISP-style framing during real work.
