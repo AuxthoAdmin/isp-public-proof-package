@@ -10,7 +10,7 @@ These traces are included as observed reuse examples. They are not presented as 
 
 ![Post-compaction ISP realignment](../proof/screens/observed-reuse/01-post-compaction-isp-realignment-redacted.png)
 
-Figure 1. Redacted trace showing post-compaction realignment around ISP-style orchestration, including lane selection and role-based delegation.
+Figure 1. Redacted trace showing post-compaction realignment around an ISP-style operating frame, including lane selection and role-scoped task framing.
 
 Observation:
 

@@ -6,6 +6,8 @@ It is not a new model.
 It is not a production runtime release.
 It is an exploration of how AI work can stay bounded, visible, and reviewable while moving from request to result.
 
+In this public package, controlled execution means keeping a run bounded, visible, and reviewable, not exposing a production orchestration system.
+
 Live lineage page: https://auxtho.com/lineage/isp/
 
 ## Core Flow
@@ -47,14 +49,6 @@ The important part is that the work moved through a visible flow instead of disa
 
 This proof should be read as a workflow proof, not an efficacy benchmark.
 
-## Observed Reuse Traces
-
-This package may include redacted traces where an assistant used ISP-style framing during real work.
-
-These traces are included as observed reuse examples. They are not presented as novelty claims, benchmark results, or production-readiness evidence.
-
-See [Observed Reuse Traces](docs/observed-reuse-traces.md).
-
 ## What This Is Not
 
 ISP Layer is not:
@@ -73,6 +67,14 @@ This repository does not include internal verifier mechanics, fallback chains, l
 Auxtho remains focused on governed release for AI-assisted internal artifacts.
 
 ISP Layer should be understood as a separate prototype from the design lineage behind Auxtho, not as the current Auxtho production core.
+
+## Observed Reuse Traces
+
+This package may include redacted traces where an assistant used ISP-style framing during real work.
+
+These traces are included as observed reuse examples. They are not presented as novelty claims, benchmark results, or production-readiness evidence.
+
+See [Observed Reuse Traces](docs/observed-reuse-traces.md).
 
 ## Generated File Note
 

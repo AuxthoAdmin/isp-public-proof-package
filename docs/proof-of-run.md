@@ -18,6 +18,8 @@ The current proof set shows two consecutive tasks:
 1. create `hello.txt` containing exactly `Hello from ISP`
 2. create a landing-page draft with `index.html` and `styles.css`
 
+The tasks are intentionally small. The purpose is not to demonstrate task difficulty, but to show the run shape: request, progress, review, and closure.
+
 ## What this proof demonstrates
 
 - a request entering a visible workflow state
