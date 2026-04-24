@@ -1,101 +1,90 @@
-# ISP
-## AI workflow verification layer
+# Intent Synchronization Protocol (ISP) Layer
 
-ISP is a separate public proof-of-run package from the design lineage behind Auxtho.
+ISP Layer is an Auxtho Labs concept note and prototype workflow proof for controlled AI execution.
 
-It explores a direction we care about: how delegated AI work can stay visible, reviewable, and easier to continue over time.
-
-This package shows only the public proof surface, not the internal protocol, correction logic, or production core.
+It is not a new model.
+It is not a production runtime release.
+It is an exploration of how AI work can stay bounded, visible, and reviewable while moving from request to result.
 
 Live lineage page: https://auxtho.com/lineage/isp/
 
----
+## Core Flow
 
-## What ISP is
+```text
+request -> controlled run -> visible progress -> review -> closing decision
+```
 
-ISP is:
-- an AI workflow verification layer
-- a separate prototype
-- a proof-oriented concept for request, progress, and review
-- a way of making AI work more visible while it runs and easier to inspect when it returns
+Most AI systems focus on the final output.
 
-## What ISP is not
+ISP Layer focuses on the operating frame around the output:
 
-ISP is not:
-- the current Auxtho production runtime
-- a standalone commercial platform
-- a broad orchestration system
-- an AI operating system
+- what was requested
+- what the current goal is
+- what scope should be preserved
+- where execution is happening
+- when the result should return to review
+- how the run closes
+
+The goal is simple:
+
+make AI work easier to observe, constrain, and review.
+
+The hard part is not generating outputs.
+The hard part is keeping intent consistent from request to decision.
+
+## Prototype Workflow Proof
+
+This repository contains an early prototype workflow proof.
+
+The proof shows two small runs:
+
+1. creating a simple text artifact
+2. creating a small landing-page draft with HTML and CSS
+
+The important part is not that files were generated.
+
+The important part is that the work moved through a visible flow instead of disappearing between request and result.
+
+This proof should be read as a workflow proof, not an efficacy benchmark.
+
+## Observed Reuse Traces
+
+This package may include redacted traces where an assistant used ISP-style framing during real work.
+
+These traces are included as observed reuse examples. They are not presented as novelty claims, benchmark results, or production-readiness evidence.
+
+See [Observed Reuse Traces](docs/observed-reuse-traces.md).
+
+## What This Is Not
+
+ISP Layer is not:
+
+- a new foundation model
+- a public protocol standard
+- a universal agent framework
+- a production Auxtho module
 - a full protocol disclosure
+- a claim that every workflow should operate this way
 
----
-
-## Why this repository exists
-
-The purpose of this repository is to publish a narrow proof set.
-
-The proof is not that AI can generate output.
-The proof is that the work can remain visible while it runs and reviewable when it returns.
-
----
-
-## What this proof package contains
-
-This repository includes:
-
-- a short concept note
-- a proof-of-run note
-- real screenshots from the prototype
-- generated proof files from the working run
-
-Proof flow:
-- request
-- progress
-- review
-
----
-
-## What this proof package does not contain
-
-This repository does not include:
-
-- internal verifier mechanics
-- fallback chains
-- lane internals
-- hidden policy logic
-- raw provider logs
-- security-sensitive implementation detail
-- the full current Auxtho runtime
-
----
-
-## Core message
-
-AI output is easy to generate.
-AI work is harder to keep oriented.
-
-ISP is a prototype that explores how AI work can stay visible from request, through execution, into review.
-
----
+This repository does not include internal verifier mechanics, fallback chains, lane internals, hidden policy logic, raw provider logs, or security-sensitive implementation detail.
 
 ## Relationship to Auxtho
 
 Auxtho remains focused on governed release for AI-assisted internal artifacts.
 
-ISP should be understood as a separate prototype from the design lineage behind Auxtho, not as the current Auxtho production core.
+ISP Layer should be understood as a separate prototype from the design lineage behind Auxtho, not as the current Auxtho production core.
 
----
-
-## Internal agent-assisted development example
-
-A separate internal agent-assisted development example exists, but it is not included in this public proof package because it contains internal workflow detail.
-
----
-
-## Generated file note
+## Generated File Note
 
 The generated `index.html` included in the proof workspace is preserved as the actual output of the run.
-Its copy should not be read as the current public positioning for ISP.
+Its copy should not be read as the current public positioning for ISP Layer.
+
+## Short Version
+
+AI work should not disappear between request and result.
+
+ISP Layer explores how a request can become a bounded, visible, reviewable run.
+
 
 
 
