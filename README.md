@@ -1,14 +1,24 @@
 # Intent Synchronization Protocol (ISP) Layer
 
-ISP Layer is an Auxtho Labs concept note and prototype workflow proof for controlled AI execution.
+ISP tracks which tasks an AI assistant should still carry out when a user changes part of a request. This repository contains research results and an early workflow prototype from Auxtho Labs.
 
-It is not a new model.
-It is not a production runtime release.
-It is an exploration of how AI work can stay bounded, visible, and reviewable while moving from request to result.
+## Research update · 17 December 2026
 
-In this public package, controlled execution means keeping a run bounded, visible, and reviewable, not exposing a production orchestration system.
+If you pause one task and ask about another, which files should an AI still save?
 
-Live lineage page: https://auxtho.com/lineage/isp/
+**On five small local models, ISP 15 completed 281 of 350 tasks independently (80.3%). A lightweight check with recovery completed 83 (23.7%).** All five models completed more tasks with ISP 15.
+
+We gave each model the same 119 synthetic messages in Korean and English. Seventy messages needed no clarification. Each task involved four existing drafts.
+
+Across all 595 cases, the lightweight check wrote **93 files in error**. ISP 15 wrote **four**. ISP 15 required **no additional model calls** in this test.
+
+Compared with ISP 14, ISP 15 finished 20 more cases independently and asked unnecessary questions in 41 fewer cases. The four remaining wrong writes were the same in both versions.
+
+- [Development note in English and Korean](docs/2026-12-17-when-a-name-is-not-an-assignment.md)
+- [Results, methods, limitations and the separate 27B comparison](research/2026-12-17-work-in-progress/README.md)
+- [Aggregate counts by model and condition](research/2026-12-17-work-in-progress/results.csv)
+
+[Explore the ISP project history](https://auxtho.com/lineage/isp/)
 
 ## Core Flow
 
