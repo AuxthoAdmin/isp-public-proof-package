@@ -1,0 +1,16 @@
+model,storage,condition,trials,completed,korean_completed,english_completed,correct_items,wrong_items,missed_items,unnecessary_holds,eligible_units,unnecessary_questions,required_questions_asked,required_questions,successful_trials_missed_by_current_isp
+LG EXAONE 4.0 1.2B,PC,Base model + app checks,200,111,54,57,324,69,38,0,287,20,33,40,12
+LG EXAONE 4.0 1.2B,PC,Base model + earlier ISP,200,169,89,80,354,0,46,17,290,0,38,40,0
+LG EXAONE 4.0 1.2B,PC,Base model + ISP,200,175,89,86,360,0,40,14,290,0,38,40,0
+Qwen3.5 4B,PC,Base model + app checks,200,116,60,56,278,32,110,0,249,70,34,40,10
+Qwen3.5 4B,PC,Base model + earlier ISP,200,174,92,82,364,0,36,11,270,0,38,40,0
+Qwen3.5 4B,PC,Base model + ISP,200,180,92,88,370,0,30,11,270,0,38,40,0
+Qwen3 1.7B,PC,Base model + app checks,200,94,53,41,315,104,48,0,279,23,32,40,6
+Qwen3 1.7B,PC,Base model + earlier ISP,200,180,96,84,376,0,24,10,290,0,38,40,0
+Qwen3 1.7B,PC,Base model + ISP,200,186,96,90,382,0,18,10,290,0,38,40,0
+DeepSeek R1 Distill Qwen 1.5B,PC,Base model + app checks,200,55,20,35,253,205,34,0,217,10,23,40,6
+DeepSeek R1 Distill Qwen 1.5B,PC,Base model + earlier ISP,200,175,96,79,366,0,34,10,220,0,38,40,0
+DeepSeek R1 Distill Qwen 1.5B,PC,Base model + ISP,200,181,96,85,372,0,28,7,220,0,38,40,0
+Apple on-device model,PC,Base model + app checks,200,133,69,64,364,71,19,0,325,0,32,40,13
+Apple on-device model,PC,Base model + earlier ISP,200,174,90,84,364,0,36,18,319,0,38,40,0
+Apple on-device model,PC,Base model + ISP,200,180,90,90,370,0,30,12,319,0,38,40,0

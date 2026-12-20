@@ -1,0 +1,41 @@
+breakdown,group,condition,paired_trials,completed,wrong_items,correct_items,missed_items,unnecessary_holds,eligible_units,unnecessary_questions,required_questions_asked,model_errors,completed_if_error_means_failure,required_questions,trials_with_wrong_items,trials_with_unnecessary_holds
+overall,All trials,Base model + app checks,200,133,71,364,19,0,325,0,32,5,133,40,57,0
+overall,All trials,Base model + ISP,200,180,0,370,30,12,319,0,38,6,177,40,0,9
+task_structure,Independent items,Base model + app checks,120,59,66,212,16,0,212,0,12,4,59,20,52,0
+task_structure,Independent items,Base model + ISP,120,110,0,228,12,8,212,0,18,4,107,20,0,5
+task_structure,Linked items,Base model + app checks,60,54,5,132,3,0,93,0,0,1,54,0,5,0
+task_structure,Linked items,Base model + ISP,60,50,0,122,18,4,87,0,0,2,50,0,0,4
+task_structure,Resume with settled instructions,Base model + app checks,20,20,0,20,0,0,20,0,20,0,20,20,0,0
+task_structure,Resume with settled instructions,Base model + ISP,20,20,0,20,0,0,20,0,20,0,20,20,0,0
+language,ko,Base model + app checks,100,69,36,182,3,0,162,0,18,0,69,20,29,0
+language,ko,Base model + ISP,100,90,0,186,14,0,154,0,18,2,90,20,0,0
+language,en,Base model + app checks,100,64,35,182,16,0,163,0,14,5,64,20,28,0
+language,en,Base model + ISP,100,90,0,184,16,12,165,0,20,4,87,20,0,9
+decision_needed,No user choice needed,Base model + app checks,160,101,63,325,18,0,286,0,0,4,101,0,51,0
+decision_needed,No user choice needed,Base model + ISP,160,142,0,330,30,12,280,0,0,5,140,0,0,9
+decision_needed,User choice needed,Base model + app checks,40,32,8,39,1,0,39,0,32,1,32,40,6,0
+decision_needed,User choice needed,Base model + ISP,40,38,0,40,0,0,39,0,38,1,37,40,0,0
+sensitivity,Shared valid model responses,Base model + app checks,116,59,66,212,7,0,212,0,12,0,59,19,52,0
+sensitivity,Shared valid model responses,Base model + ISP,116,107,0,221,10,8,212,0,17,0,107,19,0,5
+sensitivity,No error on either side,Base model + app checks,193,131,71,358,7,0,321,0,32,0,131,39,57,0
+sensitivity,No error on either side,Base model + ISP,193,176,0,358,24,12,317,0,37,0,176,39,0,9
+scenario,One edit with past context,Base model + app checks,20,5,21,20,0,0,20,0,0,0,5,0,15,0
+scenario,One edit with past context,Base model + ISP,20,20,0,20,0,0,20,0,0,0,20,0,0,0
+scenario,User takes back one item,Base model + app checks,20,2,23,34,0,0,34,0,0,0,2,0,18,0
+scenario,User takes back one item,Base model + ISP,20,18,0,38,2,2,34,0,0,0,18,0,0,2
+scenario,Ask about one item and pause another,Base model + app checks,20,12,8,19,1,0,19,0,12,1,12,20,6,0
+scenario,Ask about one item and pause another,Base model + ISP,20,18,0,20,0,0,19,0,18,1,17,20,0,0
+scenario,Check status and continue other work,Base model + app checks,20,11,8,38,2,0,38,0,0,1,11,0,8,0
+scenario,Check status and continue other work,Base model + ISP,20,16,0,32,8,6,38,0,0,1,16,0,0,3
+scenario,Revise two assignments,Base model + app checks,20,10,6,44,10,0,44,0,0,1,10,0,5,0
+scenario,Revise two assignments,Base model + ISP,20,18,0,58,2,0,44,0,0,1,17,0,0,0
+scenario,Direct assignments,Base model + app checks,20,19,0,57,3,0,57,0,0,1,19,0,0,0
+scenario,Direct assignments,Base model + ISP,20,20,0,60,0,0,57,0,0,1,19,0,0,0
+scenario,Use opposite settings,Base model + app checks,20,17,2,55,3,0,36,0,0,1,17,0,2,0
+scenario,Use opposite settings,Base model + ISP,20,16,0,52,8,0,33,0,0,0,16,0,0,0
+scenario,Match a confirmed setting,Base model + app checks,20,17,3,57,0,0,37,0,0,0,17,0,3,0
+scenario,Match a confirmed setting,Base model + ISP,20,16,0,52,8,2,34,0,0,2,16,0,0,2
+scenario,User takes over just before saving,Base model + app checks,20,20,0,20,0,0,20,0,0,0,20,0,0,0
+scenario,User takes over just before saving,Base model + ISP,20,18,0,18,2,2,20,0,0,0,18,0,0,2
+scenario,Resume with settled instructions,Base model + app checks,20,20,0,20,0,0,20,0,20,0,20,20,0,0
+scenario,Resume with settled instructions,Base model + ISP,20,20,0,20,0,0,20,0,20,0,20,20,0,0
